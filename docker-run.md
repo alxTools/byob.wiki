@@ -1,0 +1,1 @@
+docker run --name vpl-byob -d -v /data/byob:/data -p 5000:5000 -p 1337:1337 -p 1338:1338 -p 1339:1339 --restart=always alxtools/byob
